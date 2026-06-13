@@ -24,3 +24,11 @@ Data was cleaned and analyzed in Excel, while an interactive Power BI dashboard 
 # Development Environment
 - Microsoft Excel
 - Power BI Desktop
+
+#  📂 Dataset Information
+- Dataset Name: Grocery purchasing pattern dataset 2025
+- Source: Kaggle Dataset
+- Size: Number of rows:500+(transactions) and columns: 10(features)
+
+
+
